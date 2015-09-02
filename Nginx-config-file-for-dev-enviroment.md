@@ -1,4 +1,4 @@
-
+`
 http {
 ...
 
@@ -12,3 +12,4 @@ server{
         location /api {
              proxy_pass https://api.server.url.no;
         }
+`
